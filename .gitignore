@@ -7,6 +7,9 @@
 # exclude Jupiter notebooks
 !*.ipynb
 
+# exclude exported Jupiter notebooks
+!*.html
+
 # exclude README.md
 !README.md
 
